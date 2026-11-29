@@ -7,25 +7,25 @@
     "tp_multiplier": 3.526
   },
   "ETH/USDT:USDT": {
-    "buy_rsi": 51,
-    "short_rsi": 63,
-    "trend_adx": 30,
-    "sl_multiplier": 3.239,
-    "tp_multiplier": 2.755
+    "buy_rsi": 37,
+    "short_rsi": 55,
+    "trend_adx": 31,
+    "sl_multiplier": 3.747,
+    "tp_multiplier": 3.923
   },
   "SOL/USDT:USDT": {
-    "buy_rsi": 45,
-    "short_rsi": 47,
+    "buy_rsi": 42,
+    "short_rsi": 58,
     "trend_adx": 26,
-    "sl_multiplier": 3.116,
-    "tp_multiplier": 4.921
+    "sl_multiplier": 2.971,
+    "tp_multiplier": 4.032
   },
   "ZEC/USDT:USDT": {
-    "buy_rsi": 55,
-    "short_rsi": 61,
-    "trend_adx": 23,
-    "sl_multiplier": 3.706,
-    "tp_multiplier": 5.789
+    "buy_rsi": 37,
+    "short_rsi": 55,
+    "trend_adx": 20,
+    "sl_multiplier": 1.877,
+    "tp_multiplier": 3.923
   },
   "DOGE/USDT:USDT": {
     "buy_rsi": 47,
