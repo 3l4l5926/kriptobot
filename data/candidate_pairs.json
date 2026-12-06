@@ -1,37 +1,37 @@
 {
   "pairs": [
-    "BTC/USDT:USDT",
     "ETH/USDT:USDT",
-    "SOL/USDT:USDT",
+    "BTC/USDT:USDT",
     "ZEC/USDT:USDT",
-    "DOGE/USDT:USDT"
+    "SOL/USDT:USDT",
+    "XRP/USDT:USDT"
   ],
   "count": 5,
   "pairs_detail": [
     {
-      "pair": "BTC/USDT:USDT",
-      "quote_volume": 2051999809.0,
-      "last": 58740.7
-    },
-    {
       "pair": "ETH/USDT:USDT",
-      "quote_volume": 1923160711.0,
-      "last": 1624.96
+      "quote_volume": 4704206455.0,
+      "last": 1410.86
     },
     {
-      "pair": "SOL/USDT:USDT",
-      "quote_volume": 132173216.0,
-      "last": 69.77
+      "pair": "BTC/USDT:USDT",
+      "quote_volume": 4629728722.0,
+      "last": 45055.5
     },
     {
       "pair": "ZEC/USDT:USDT",
-      "quote_volume": 88638478.0,
-      "last": 702.47
+      "quote_volume": 1421523738.0,
+      "last": 814.48
     },
     {
-      "pair": "DOGE/USDT:USDT",
-      "quote_volume": 85355205.0,
-      "last": 0.05579
+      "pair": "SOL/USDT:USDT",
+      "quote_volume": 714220222.0,
+      "last": 59.92
+    },
+    {
+      "pair": "XRP/USDT:USDT",
+      "quote_volume": 660720553.0,
+      "last": 0.749
     }
   ]
 }

@@ -1,26 +1,7 @@
 {
-  "BTC/USDT:USDT": {
-    "train_timerange": "20260801-20261030",
-    "test_timerange": "20261030-20261129",
-    "params": {
-      "buy_rsi": 36,
-      "short_rsi": 62,
-      "trend_adx": 26,
-      "sl_multiplier": 3.747,
-      "tp_multiplier": 3.526
-    },
-    "metrics": {
-      "trades": 1,
-      "profit_factor": 0.0,
-      "drawdown": 0.002940418270000009,
-      "profit_percent": -0.294041827
-    },
-    "active": false,
-    "updated_at": "2026-11-29T11:23:40.096973+00:00"
-  },
   "ETH/USDT:USDT": {
-    "train_timerange": "20260801-20261030",
-    "test_timerange": "20261030-20261129",
+    "train_timerange": "20260808-20261106",
+    "test_timerange": "20261106-20261206",
     "params": {
       "buy_rsi": 37,
       "short_rsi": 55,
@@ -29,17 +10,55 @@
       "tp_multiplier": 3.923
     },
     "metrics": {
-      "trades": 2,
+      "trades": 3,
       "profit_factor": 0.0,
-      "drawdown": 0.005895523969999999,
-      "profit_percent": -0.5895523970000001
+      "drawdown": 0.008114972989999955,
+      "profit_percent": -0.811497299
     },
     "active": false,
-    "updated_at": "2026-11-29T11:23:51.556532+00:00"
+    "updated_at": "2026-12-06T11:19:32.294724+00:00"
+  },
+  "BTC/USDT:USDT": {
+    "train_timerange": "20260808-20261106",
+    "test_timerange": "20261106-20261206",
+    "params": {
+      "buy_rsi": 51,
+      "short_rsi": 55,
+      "trend_adx": 20,
+      "sl_multiplier": 3.747,
+      "tp_multiplier": 3.923
+    },
+    "metrics": {
+      "trades": 6,
+      "profit_factor": 0.35000225322396317,
+      "drawdown": 0.009054201342692317,
+      "profit_percent": -0.590391994
+    },
+    "active": false,
+    "updated_at": "2026-12-06T11:19:52.003380+00:00"
+  },
+  "ZEC/USDT:USDT": {
+    "train_timerange": "20260808-20261106",
+    "test_timerange": "20261106-20261206",
+    "params": {
+      "buy_rsi": 51,
+      "short_rsi": 65,
+      "trend_adx": 20,
+      "sl_multiplier": 3.484,
+      "tp_multiplier": 4.066
+    },
+    "metrics": {
+      "trades": 4,
+      "profit_factor": 0.0,
+      "drawdown": 0.01652569042999994,
+      "profit_percent": -1.6525690429999997
+    },
+    "active": false,
+    "updated_at": "2026-12-06T11:20:05.436294+00:00"
   },
   "SOL/USDT:USDT": {
-    "train_timerange": "20260801-20261030",
-    "test_timerange": "20261030-20261129",
+    "train_timerange": "20260808-20261106",
+    "test_timerange": "20261106-20261206",
     "params": {
       "buy_rsi": 42,
       "short_rsi": 58,
@@ -48,17 +67,17 @@
       "tp_multiplier": 4.032
     },
     "metrics": {
-      "trades": 4,
-      "profit_factor": 0.8114336812667022,
-      "drawdown": 0.004567287605033946,
-      "profit_percent": -0.08644402700000002
+      "trades": 3,
+      "profit_factor": 0.5445448556942293,
+      "drawdown": 0.004572861731538521,
+      "profit_percent": -0.20879326199999998
     },
     "active": false,
-    "updated_at": "2026-11-29T11:24:02.939114+00:00"
+    "updated_at": "2026-12-06T11:20:21.741464+00:00"
   },
-  "ZEC/USDT:USDT": {
-    "train_timerange": "20260801-20261030",
-    "test_timerange": "20261030-20261129",
+  "XRP/USDT:USDT": {
+    "train_timerange": "20260808-20261106",
+    "test_timerange": "20261106-20261206",
     "params": {
       "buy_rsi": 37,
       "short_rsi": 55,
@@ -67,31 +86,12 @@
       "tp_multiplier": 3.923
     },
     "metrics": {
-      "trades": 5,
-      "profit_factor": 0.9881897316455736,
-      "drawdown": 0.007507612084690442,
-      "profit_percent": -0.01134650999999991
-    },
-    "active": false,
-    "updated_at": "2026-11-29T11:24:14.117002+00:00"
-  },
-  "DOGE/USDT:USDT": {
-    "train_timerange": "20260801-20261030",
-    "test_timerange": "20261030-20261129",
-    "params": {
-      "buy_rsi": 47,
-      "short_rsi": 65,
-      "trend_adx": 37,
-      "sl_multiplier": 1.794,
-      "tp_multiplier": 3.5
-    },
-    "metrics": {
-      "trades": 0,
+      "trades": 4,
       "profit_factor": 0.0,
-      "drawdown": 0.0,
-      "profit_percent": 0.0
+      "drawdown": 0.0059926687700000226,
+      "profit_percent": -0.599266877
     },
     "active": false,
-    "updated_at": "2026-11-29T11:24:24.678047+00:00"
+    "updated_at": "2026-12-06T11:20:33.756735+00:00"
   }
 }
